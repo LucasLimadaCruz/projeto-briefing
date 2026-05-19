@@ -1,0 +1,49 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+#CaixaDois{
+    width: 300px;
+    height: 300px;
+}
+/*mobile*/
+@media (max-width:750px){
+    #CaixaDois{
+        background-color: darkred;
+    }
+    #Tablet{
+        display: none;
+    }
+    #Desktop{
+        display:none;
+    }
+}
+@media(min-width:751px){
+    #Mobile{
+        display: none;
+    }
+    #Tablet{
+        display: block;
+    }
+    #Desktop{
+        display: none;
+    }
+    #CaixaDois{
+        background-color: fuchsia;
+    }
+}    
+@media(min-width:902px){
+    #CaixaDois{
+        background-color: tomato;
+    }
+    #tablet{
+        display: none;
+    }
+    #Mobile{
+        display: none;
+    }
+    #Desktop{
+        display: block;
+    }
+
+}
